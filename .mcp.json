@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "vocablo-feedback": {
+    "mnemosyne-feedback": {
       "command": "node",
       "args": ["mcp-server/index.js"]
     }

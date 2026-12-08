@@ -98,5 +98,5 @@ app.post('/api/observations', (req, res) => {
 });
 
 app.listen(PORT, () => {
-  console.log(`vocablo corriendo en http://localhost:${PORT}`);
+  console.log(`mnemosyne corriendo en http://localhost:${PORT}`);
 });

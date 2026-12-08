@@ -1,6 +1,6 @@
 {
-  "name": "Vocablo",
-  "short_name": "Vocablo",
+  "name": "Mnemosyne",
+  "short_name": "Mnemosyne",
   "description": "Aprende ingles palabra por palabra, con repeticion espaciada en contexto de frases.",
   "start_url": "/",
   "display": "standalone",

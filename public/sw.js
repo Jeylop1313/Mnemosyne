@@ -1,4 +1,4 @@
-const CACHE = 'vocablo-shell-v1';
+const CACHE = 'mnemosyne-shell-v1';
 const SHELL = ['/', '/index.html', '/style.css', '/app.js', '/manifest.json', '/icon.svg'];
 
 self.addEventListener('install', (event) => {

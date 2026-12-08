@@ -7,7 +7,7 @@ const {
 const store = require('../lib/store');
 
 const server = new Server(
-  { name: 'vocablo-feedback', version: '1.0.0' },
+  { name: 'mnemosyne-feedback', version: '1.0.0' },
   { capabilities: { tools: {} } }
 );
 

@@ -1,4 +1,4 @@
-# Vocablo
+# Mnemosyne
 
 App personal, simple, para aprender vocabulario en inglés. Pensada para usarla
 al vuelo mientras ves un video en YouTube u otra app: escribís una palabra que
