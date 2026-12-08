@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vocablo</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<meta name="theme-color" content="#0f172a">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Vocablo</h1>
+  <nav>
+    <button data-tab="add" class="tab active">Agregar</button>
+    <button data-tab="review" class="tab">Repasar <span id="dueBadge" class="badge"></span></button>
+    <button data-tab="feedback" class="tab">Observaciones</button>
+  </nav>
+</header>
+
+<main>
+  <section id="tab-add" class="tab-panel active">
+    <form id="addForm">
+      <input id="wordInput" type="text" placeholder="Escribe una palabra en ingles..." autocomplete="off" required>
+      <button type="submit">Traducir y guardar</button>
+    </form>
+    <p id="addStatus" class="status"></p>
+    <div id="addPreview" class="card preview hidden"></div>
+    <ul id="wordList" class="word-list"></ul>
+  </section>
+
+  <section id="tab-review" class="tab-panel">
+    <div id="reviewEmpty" class="status">No hay palabras pendientes de repaso ahora.</div>
+    <div id="reviewCard" class="card hidden">
+      <p class="sentence" id="reviewSentence"></p>
+      <p class="word-highlight" id="reviewWord"></p>
+      <button id="revealBtn">Mostrar traduccion</button>
+      <div id="reviewAnswer" class="hidden">
+        <p class="translation" id="reviewTranslation"></p>
+        <p class="sentence-translation" id="reviewSentenceTranslation"></p>
+        <div class="grades">
+          <button data-grade="again">De nuevo</button>
+          <button data-grade="hard">Dificil</button>
+          <button data-grade="good">Bien</button>
+          <button data-grade="easy">Facil</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tab-feedback" class="tab-panel">
+    <p class="hint">
+      Cuando notes algo mientras usas la app (un error, una traduccion rara, algo que te
+      gustaria que hiciera distinto), anotalo aqui. Despues, desde una sesion de Claude Code
+      abierta en este repositorio, pedile que revise las observaciones y mejore la app.
+    </p>
+    <form id="feedbackForm">
+      <textarea id="feedbackInput" placeholder="Que notaste?" required></textarea>
+      <button type="submit">Guardar observacion</button>
+    </form>
+    <ul id="feedbackList" class="feedback-list"></ul>
+  </section>
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
